@@ -1,0 +1,32 @@
+{
+  "id": "mistral",
+  "name": "Mistral AI",
+  "description": "Mistral AI's API (La Plateforme): an OpenAI-compatible endpoint for chat and reasoning (Mistral Large/Medium/Small, Magistral), vision (Pixtral), code completion & fill-in-the-middle (Codestral/Devstral), text embeddings, document OCR, and content moderation — plus files, batch, fine-tuning, and agents.",
+  "website": "https://mistral.ai",
+  "docsUrl": "https://docs.mistral.ai",
+  "categories": ["AI Model Providers", "Embeddings", "Developer Tools"],
+  "tags": ["llm", "mistral", "codestral", "pixtral", "chat", "embeddings", "ocr", "vision", "openai-compatible", "agents"],
+  "auth": "Bearer token (Authorization header). Get a key from https://console.mistral.ai.",
+  "pricing": "Usage-based, billed per token by model (per 1M input/output); embeddings and OCR billed per token/page. A free tier with daily quotas is available; Batch API ~50% cheaper.",
+  "docs": { "api": true, "mcp": true, "skill": true },
+  "mcpTools": [
+    "mistral_chat",
+    "mistral_models",
+    "mistral_embeddings",
+    "mistral_fim",
+    "mistral_ocr",
+    "mistral_moderations",
+    "mistral_request"
+  ],
+  "envVars": ["MISTRAL_API_KEY"],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-chat-completions.md",
+    "api-docs/03-code-examples/06-openai-sdk-compatibility.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/mistral",
+  "logo": "/logos/providers/mistral.png"
+}
